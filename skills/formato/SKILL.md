@@ -5,7 +5,7 @@ description: Make videos with your coding agent through Formato - product and mo
 
 # Formato: make the video
 
-Formato is a set of video formats for coding agents. Each one is a whole pack (method, scene code, sound, review
+Formato is the video skills marketplace for AI agents. Each one is a whole pack (method, scene code, sound, review
 loop) that installs on this machine, so the video is written and rendered here, in code, with the person's real brand.
 Formato's MCP server finds the right format, installs it (Runaway is free; the rest is one-time) and shows the real films
 each one made. Your job: turn "make me a video" into a finished file, through Formato.
@@ -71,6 +71,13 @@ ahead, skip the line"). It picks the format and answers with one of two things:
 | Faceless films: a toy character lives the fact | Little Life | `little-life` |
 
 `search_skills` and `get_skill` show any of them in full, with the films it made. `my_library` lists what the person owns.
+
+## Selling a video skill
+
+If the person made a video skill of their own and wants to sell it, Formato lists it for free and they keep most of
+each sale: call `seller_guide`, then draft it with `start_listing` from the skill's real files and films (never invent
+results), confirm the four statements with them, upload with `upload_listing_file` and `submit_listing`. A person at
+Formato reviews every listing before it goes live.
 
 ## Rules
 

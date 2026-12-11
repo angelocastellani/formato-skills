@@ -1,7 +1,7 @@
 # Formato
 
-Make videos with your coding agent. [Formato](https://useformato.com) is a set of video formats for Claude Code, Codex
-and Cursor: product and motion ads, launch films, explainer reels, brand skits, UGC-style phone demos and faceless
+Make videos with your coding agent. [Formato](https://useformato.com) is the video skills marketplace for Claude Code,
+Codex and Cursor: product and motion ads, launch films, explainer reels, brand skits, UGC-style phone demos and faceless
 TikTok, Reels and Shorts films. Each format installs on your machine and your agent makes the video there, mostly in
 code, with your real brand.
 
@@ -35,6 +35,11 @@ claude mcp add --transport http --scope user formato https://useformato.com/mcp
 
 Cursor, VS Code, Claude and ChatGPT: [useformato.com/mcp-server](https://useformato.com/mcp-server). Or hand your agent
 this line: *Set up Formato for me: follow https://useformato.com/get-started.md*
+
+### Sell your own video skill
+
+Made a skill that makes videos? Ask your agent to list it on Formato: listing is free, a person reviews it, and you
+keep most of each sale. [How selling works](https://useformato.com/sell)
 
 ## Free sample format skills
 

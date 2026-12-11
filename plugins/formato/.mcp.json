@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "formato": {
+      "type": "http",
+      "url": "https://useformato.com/mcp"
+    }
+  }
+}

@@ -1,8 +1,45 @@
-# Formato skills
+# Formato
 
-Free sample format skills from [Formato](https://useformato.com), a store of creative workflow packs for coding agents. Each skill teaches Claude Code, Cursor or Codex how to write and structure a faceless short film in a given format. The films are drawn in code, not generated.
+Make videos with your coding agent. [Formato](https://useformato.com) is a set of video formats for Claude Code, Codex
+and Cursor: product and motion ads, launch films, explainer reels, brand skits, UGC-style phone demos and faceless
+TikTok, Reels and Shorts films. Each format installs on your machine and your agent makes the video there, mostly in
+code, with your real brand.
 
-This repository has four of Formato's nine faceless formats, released as free samples, plus the shared front-door skill they depend on.
+## The Formato plugin (Claude Code)
+
+The plugin brings Formato's MCP server and the skill that uses it. Ask for any video and your agent picks the format,
+shows you the real films it made, installs it and makes yours.
+
+```text
+/plugin marketplace add angelocastellani/formato-skills
+/plugin install formato@formato
+```
+
+Then run `/mcp`, choose **formato** and **Authenticate**: your browser opens Formato's sign-in (Google, or your email and
+a six-digit code). Ask: *"Use Formato to make me a Runaway film about my morning coffee."*
+
+- **Free:** Runaway, a whole format with its renderer: one small thing doubles at every step until it breaks the world.
+- **Everything else:** $49 a pack once, or every pack for $99 in the box set. Your agent hands you a Stripe checkout
+  link; you pay in your browser. 14-day refund.
+
+### Other agents
+
+The MCP server works in any app that speaks MCP: `https://useformato.com/mcp` (Streamable HTTP, sign-in in the browser).
+
+```sh
+# Codex
+codex mcp add formato --url https://useformato.com/mcp && codex mcp login formato
+# Claude Code without the plugin
+claude mcp add --transport http --scope user formato https://useformato.com/mcp
+```
+
+Cursor, VS Code, Claude and ChatGPT: [useformato.com/mcp-server](https://useformato.com/mcp-server). Or hand your agent
+this line: *Set up Formato for me: follow https://useformato.com/get-started.md*
+
+## Free sample format skills
+
+This repository also has four of Formato's nine faceless formats as plain skills (the writing engine, picture rules and
+worked examples, without the renderer), plus the shared `whatif` skill they read first, and the `formato` skill above.
 
 | Skill | What it makes | Example on Formato |
 | --- | --- | --- |
@@ -11,9 +48,7 @@ This repository has four of Formato's nine faceless formats, released as free sa
 | [Field Guide](skills/field-guide) | Numbered printed plates that draw themselves, in a signature look | [The Long Summer](https://useformato.com/field-guide?film=wi-the-long-summer) |
 | [Specimen](skills/specimen) | One object on a stage: how it's made, what's inside, what breaks it | [Glass Tear](https://useformato.com/specimen?film=wi-glass-tear) |
 
-The [whatif](skills/whatif) skill is the front door: it helps pick a format and holds the method, writing and review notes the four formats share. The format skills tell the agent to read it first.
-
-## Install
+## Install the sample skills
 
 Clone the repo, then copy the skill folders into the place your agent loads skills from. The worked examples in `examples/` stay with the repo; open the repo (or copy `examples/` next to the skills) if you want the agent to read them.
 

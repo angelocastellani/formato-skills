@@ -1,0 +1,23 @@
+{
+  "name": "formato",
+  "owner": {
+    "name": "Formato",
+    "email": "hello@useformato.com"
+  },
+  "metadata": {
+    "description": "Formato for Claude Code: make videos with your agent, rendered in code on your machine."
+  },
+  "plugins": [
+    {
+      "name": "formato",
+      "source": "./plugins/formato",
+      "description": "Make product ads, launch films, explainer reels, skits, UGC-style demos and faceless shorts with your agent. Brings Formato's MCP server (Runaway is free) and the skill that uses it.",
+      "author": {
+        "name": "Formato",
+        "email": "hello@useformato.com"
+      },
+      "category": "productivity",
+      "homepage": "https://useformato.com/mcp-server"
+    }
+  ]
+}

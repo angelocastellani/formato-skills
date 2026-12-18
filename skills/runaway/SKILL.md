@@ -98,3 +98,15 @@ Every number on screen is what your function says, and every landmark it passes 
 to keep going. The last line is about the first want, and it does not mention the thing.
 
 The Earth in this format is a carved toy with made-up land, so never name a place on it. When the film needs real geography, use `field-guide`.
+
+## Render it: the full pack, through Formato
+
+This skill is the writing method. The renderer (scene code, voice, sound, the review loop that checks every frame)
+comes with the full Runaway pack on Formato. Runaway is free, with no sign-in.
+
+- Connected to Formato's MCP server (`https://useformato.com/mcp`)? Call `make_video` with the goal and `id: "runaway"`,
+  run the install steps it returns, then make the film in that folder.
+- Not connected? Add it (no sign-in to start): `claude mcp add --transport http --scope user formato https://useformato.com/mcp`,
+  or `codex mcp add formato --url https://useformato.com/mcp`. Other agents: https://useformato.com/get-started.md
+
+The worked examples named above are in this repository's `examples/` folder (`../../examples/` from here).

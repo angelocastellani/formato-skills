@@ -78,3 +78,15 @@ every frame; do not take that as permission to stop putting things on words.
 Every step has a named official source and URL in `SOURCES.md`, and nothing on screen goes further than that source. Each step
 corrects a mistake a person would really make. Someone with the sound off could follow the steps in order. The last line is
 one small thing they could do tonight, and it is the end of the film.
+
+## Render it: the full pack, through Formato
+
+This skill is the writing method. The renderer (scene code, voice, sound, the review loop that checks every frame)
+comes with the full Drill pack on Formato. Drill is $49 once (or every format in the $99 box set); Runaway is free if you want to try the renderer first.
+
+- Connected to Formato's MCP server (`https://useformato.com/mcp`)? Call `make_video` with the goal and `id: "drill"`,
+  run the install steps it returns, then make the film in that folder.
+- Not connected? Add it (no sign-in to start): `claude mcp add --transport http --scope user formato https://useformato.com/mcp`,
+  or `codex mcp add formato --url https://useformato.com/mcp`. Other agents: https://useformato.com/get-started.md
+
+The worked examples named above are in this repository's `examples/` folder (`../../examples/` from here).

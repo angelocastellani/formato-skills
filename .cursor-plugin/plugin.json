@@ -1,0 +1,31 @@
+{
+  "name": "formato",
+  "displayName": "Formato",
+  "version": "1.2.0",
+  "description": "Make videos with your coding agent: product and motion ads, launch films, explainer reels, brand skits, UGC-style demos and faceless shorts, rendered in code on your machine. Formato's MCP server (Runaway is free, no sign-in) plus the formato skill and four free format skills.",
+  "author": {
+    "name": "Formato",
+    "email": "hello@useformato.com",
+    "url": "https://useformato.com/"
+  },
+  "logo": "./assets/icon.svg",
+  "homepage": "https://useformato.com/mcp-server",
+  "repository": "https://github.com/angelocastellani/formato-skills",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "remotion",
+    "motion-graphics",
+    "ads",
+    "tiktok",
+    "reels",
+    "shorts",
+    "explainer",
+    "ugc",
+    "faceless",
+    "mcp",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

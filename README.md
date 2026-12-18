@@ -15,20 +15,26 @@ shows you the real films it made, installs it and makes yours.
 /plugin install formato@formato
 ```
 
-Then run `/mcp`, choose **formato** and **Authenticate**: your browser opens Formato's sign-in (Google, or your email and
-a six-digit code). Ask: *"Use Formato to make me a Runaway film about my morning coffee."*
+No sign-in to start. Ask: *"Use Formato to make me a Runaway film about my morning coffee."* Your agent installs the
+free format and makes the film. For packs you buy later, your browser opens Formato's sign-in once (Google, or your email
+and a six-digit code).
 
-- **Free:** Runaway, a whole format with its renderer: one small thing doubles at every step until it breaks the world.
+- **Free, no sign-in:** Runaway, a whole format with its renderer: one small thing doubles at every step until it breaks the world.
 - **Everything else:** $49 a pack once, or every pack for $99 in the box set. Your agent hands you a Stripe checkout
   link; you pay in your browser. 14-day refund.
 
 ### Other agents
 
-The MCP server works in any app that speaks MCP: `https://useformato.com/mcp` (Streamable HTTP, sign-in in the browser).
+The MCP server works in any app that speaks MCP: `https://useformato.com/mcp` (Streamable HTTP, MCP 2026-07-28 and
+earlier; it also serves the `formato` skill to clients that load skills from MCP servers). This repository installs in
+Claude Code (`.claude-plugin`), Cursor (`.cursor-plugin`), Gemini CLI (`gemini-extension.json`) and every client that
+reads Agent Plugins (`plugin.json`, `mcp.json`): Codex, VS Code and Copilot, Kiro, Antigravity and more.
 
 ```sh
 # Codex
-codex mcp add formato --url https://useformato.com/mcp && codex mcp login formato
+codex mcp add formato --url https://useformato.com/mcp
+# Gemini CLI
+gemini extensions install https://github.com/angelocastellani/formato-skills
 # Claude Code without the plugin
 claude mcp add --transport http --scope user formato https://useformato.com/mcp
 ```
@@ -44,7 +50,8 @@ keep most of each sale. [How selling works](https://useformato.com/sell)
 ## Free sample format skills
 
 This repository also has four of Formato's nine faceless formats as plain skills (the writing engine, picture rules and
-worked examples, without the renderer), plus the shared `whatif` skill they read first, and the `formato` skill above.
+worked examples; the renderer comes with each pack through Formato), plus the shared `whatif` skill they read first, and
+the `formato` skill above.
 
 | Skill | What it makes | Example on Formato |
 | --- | --- | --- |
@@ -104,3 +111,7 @@ To render a finished film you still need Node 20 or newer, ffmpeg, Remotion (fre
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Privacy
+
+The MCP server is Formato's: [privacy policy](https://useformato.com/privacy). The skills run on your machine and send nothing.

@@ -35,3 +35,9 @@ subject's best format is not here, say which one it is and offer the closest for
 ## Then
 
 Follow the format's skill. It tells you where it differs from `references/method.md`.
+
+## The renderer
+
+These formats are written here and rendered by Formato's What If packs: Runaway is free with no sign-in, the other
+eight are $49 each or all of them in the $99 box set. Connect Formato's MCP server (`https://useformato.com/mcp`) and
+call `make_video` with the goal; it installs the pack and you make the film in that folder.

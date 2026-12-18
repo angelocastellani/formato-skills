@@ -68,3 +68,15 @@ the sheet too: something has to be getting drawn.
 
 Sound off, a stranger can say what the figure is by the time it is finished. Every plate is one step and each grows out of the
 last. Nothing on the page is ever finished for long. Every fact is in `SOURCES.md`, and the figure says so when it is a sketch.
+
+## Render it: the full pack, through Formato
+
+This skill is the writing method. The renderer (scene code, voice, sound, the review loop that checks every frame)
+comes with the full Field Guide pack on Formato. Field Guide is $49 once (or every format in the $99 box set); Runaway is free if you want to try the renderer first.
+
+- Connected to Formato's MCP server (`https://useformato.com/mcp`)? Call `make_video` with the goal and `id: "field-guide"`,
+  run the install steps it returns, then make the film in that folder.
+- Not connected? Add it (no sign-in to start): `claude mcp add --transport http --scope user formato https://useformato.com/mcp`,
+  or `codex mcp add formato --url https://useformato.com/mcp`. Other agents: https://useformato.com/get-started.md
+
+The worked examples named above are in this repository's `examples/` folder (`../../examples/` from here).

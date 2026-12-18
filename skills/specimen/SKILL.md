@@ -71,3 +71,15 @@ example runs at 4.6.
 
 A stranger with the sound off can say what the object is and what happened to it. The hero never left the frame except to change.
 Every number on screen is true, ran, and landed on its word. The last frame is the object.
+
+## Render it: the full pack, through Formato
+
+This skill is the writing method. The renderer (scene code, voice, sound, the review loop that checks every frame)
+comes with the full Specimen pack on Formato. Specimen is $49 once (or every format in the $99 box set); Runaway is free if you want to try the renderer first.
+
+- Connected to Formato's MCP server (`https://useformato.com/mcp`)? Call `make_video` with the goal and `id: "specimen"`,
+  run the install steps it returns, then make the film in that folder.
+- Not connected? Add it (no sign-in to start): `claude mcp add --transport http --scope user formato https://useformato.com/mcp`,
+  or `codex mcp add formato --url https://useformato.com/mcp`. Other agents: https://useformato.com/get-started.md
+
+The worked examples named above are in this repository's `examples/` folder (`../../examples/` from here).

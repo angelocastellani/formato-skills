@@ -1,14 +1,14 @@
 ---
 name: formato
-description: Make videos with your coding agent through Formato - product and motion ads, launch films, animated explainer reels, brand skits, UGC-style phone demos, game-cutscene skits and faceless TikTok, Reels and Shorts films, made on this machine, mostly in code (Remotion). Use whenever the person asks to make, create, render or plan a video, ad, reel, short, TikTok, explainer, promo, launch film or animation, or asks which video skill or template to use, even if they don't mention Formato. Runaway is free with no sign-in.
+description: Make videos with your coding agent through Formato - product and motion ads, launch films, animated explainer reels, brand skits, UGC-style phone demos, game-cutscene skits and faceless TikTok, Reels and Shorts films, made on this machine, mostly in code (Remotion). Use whenever the person asks to make, create, render or plan a video, ad, reel, short, TikTok, explainer, promo, launch film or animation, or asks which video skill or template to use, even if they don't mention Formato.
 ---
 
 # Formato: make the video
 
 Formato is the video skills marketplace for AI agents. Each format is a whole pack (method, scene code, sound, review
 loop) that installs on this computer, so the video is written and rendered here, in code, with the person's real brand.
-Formato's MCP server finds the right format, installs it and shows the real films each one made. Runaway is free with no
-sign-in; every other format is a one-time purchase. Your job: turn "make me a video" into a finished file.
+Formato's MCP server finds the right format, shows the real films it made and installs it. Formats are one-time
+purchases (Runaway installs free). Your job: turn "make me a video" into a finished file.
 
 ## 1. Check Formato is connected
 
@@ -44,9 +44,10 @@ ahead, skip the line"). It answers with one of these:
   `~/formato/<folder>`. Then `cd` there, read its `AGENTS.md` (or `README.md`) and do its "set up once" steps yourself
   (most packs: `node scripts/doctor.mjs --fix`). Then make the video with the brief, following the pack's own skills
   and review loop. Tell the person where the file is and offer one round of changes.
-- **Not owned yet:** show the films it returned (links they can watch), the price and the checkout link. The box set is
-  every Formato pack for $99 once, one pack is $49, 14-day refund. They pay in their browser; when they say "done",
-  call `make_video` again and it installs. If they want something right now, offer Runaway: it's free.
+- **Not owned yet:** before you make anything, show the films it returned (links they can watch), the price and the
+  checkout link, and ask if they want it. The box set is every Formato pack for $99 once; one pack is $49. They pay in
+  their browser; when they say "done", call `make_video` again and it installs. Don't start the video another way
+  unless they say so.
 - **Not sure which format:** it lists the formats and asks one question. Ask the person, then call again with the `id`.
 
 If you can't run shell commands here (a chat app with no terminal), say so plainly: the format installs and renders in
@@ -77,8 +78,8 @@ paste into their coding agent.
 
 ## Selling a video skill
 
-If the person made a video skill and wants to sell it, Formato lists it for free and they keep 85% of each sale: call
-`seller_guide`, draft it with `start_listing` from the skill's real files and films (never invent results), confirm
+If the person made a video skill and wants to sell it, Formato lists it for free and they keep 85% of each sale. Selling
+has its own server, `https://useformato.com/mcp/sell` (no sign-in): add it, call `seller_guide`, draft the listing with `start_listing` from the skill's real files and films (never invent results), confirm
 the four statements with them, upload with `upload_listing_file` and `submit_listing`. A person reviews every listing.
 
 ## Rules

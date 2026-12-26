@@ -1,7 +1,7 @@
 {
   "name": "formato",
   "description": "The video skills marketplace for AI agents. Make videos with your coding agent: product and motion ads, launch films, explainer reels, brand skits, UGC-style demos and faceless shorts, rendered in code on your machine. Formato's MCP server (Runaway is free, no sign-in) plus the formato skill and four free format skills.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": {
     "name": "Formato",
     "email": "hello@useformato.com",

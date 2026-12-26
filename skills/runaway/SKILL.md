@@ -9,7 +9,10 @@ Nobody can feel an exponential. So this film does not explain one. It stands a p
 look away, and lets you read the number going past. By the end the thing is past the Moon, and the person is still embarrassed about
 the same small thing as in the first second. That gap is the film.
 
-Read `../whatif/references/method.md` and `writing.md` first. Worked example: `examples/pass-the-note/`. Open its `scenes.tsx`; copy its
+Read `references/method.md` and `references/writing.md` first; `references/review.md` is for the finished cut. Commands in `bin/`
+and files in `src/` and `format/` come with the pack: see "Render it" at the end before you run anything.
+
+Worked example: `examples/pass-the-note/`. Open its `scenes.tsx`; copy its
 ladder, its shots and its ending, never its subject. Then `references/premises.md` before you write a word.
 
 ## The film has three layers of words, and they do three jobs
@@ -101,7 +104,7 @@ The Earth in this format is a carved toy with made-up land, so never name a plac
 
 ## Render it: the full pack, through Formato
 
-This skill is the writing method. The renderer (scene code, voice, sound, the review loop that checks every frame)
+This skill is the writing method. On its own it gives you a sourced script, the lines in `film.json` and a shot plan. The renderer (scene code, voice, sound, the review loop that checks every frame)
 comes with the full Runaway pack on Formato. Runaway is free, with no sign-in.
 
 - Connected to Formato's MCP server (`https://useformato.com/mcp`)? Call `make_video` with the goal and `id: "runaway"`,
@@ -109,4 +112,4 @@ comes with the full Runaway pack on Formato. Runaway is free, with no sign-in.
 - Not connected? Add it (no sign-in to start): `claude mcp add --transport http --scope user formato https://useformato.com/mcp`,
   or `codex mcp add formato --url https://useformato.com/mcp`. Other agents: https://useformato.com/get-started.md
 
-The worked examples named above are in this repository's `examples/` folder (`../../examples/` from here).
+The worked examples named above are in this skill's own `examples/` folder.

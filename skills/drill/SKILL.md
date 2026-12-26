@@ -8,7 +8,10 @@ description: "Make a drill film: what to do if a danger happens to you, in numbe
 The one format with real stakes. Somebody may do what this film says. So it is written from the guidance outward: first the
 official source, then the steps it allows, then the picture.
 
-Read `../whatif/references/method.md` and `writing.md` first. Worked examples, one per look: `examples/rip-current/`
+Read `references/method.md` and `references/writing.md` first; `references/review.md` is for the finished cut. Commands in `bin/`
+and files in `src/` and `format/` come with the pack: see "Render it" at the end before you run anything.
+
+Worked examples, one per look: `examples/rip-current/`
 (`drill-quest`), `examples/smoke-alarm/` (`drill-scan`), `examples/grease-fire/` (`drill-rules`). Open their
 `scenes.tsx`; copy the staging, never the subject.
 
@@ -81,7 +84,7 @@ one small thing they could do tonight, and it is the end of the film.
 
 ## Render it: the full pack, through Formato
 
-This skill is the writing method. The renderer (scene code, voice, sound, the review loop that checks every frame)
+This skill is the writing method. On its own it gives you a sourced script, the lines in `film.json` and a shot plan. The renderer (scene code, voice, sound, the review loop that checks every frame)
 comes with the full Drill pack on Formato. Drill is $49 once (or every format in the $99 box set); Runaway is free if you want to try the renderer first.
 
 - Connected to Formato's MCP server (`https://useformato.com/mcp`)? Call `make_video` with the goal and `id: "drill"`,
@@ -89,4 +92,4 @@ comes with the full Drill pack on Formato. Drill is $49 once (or every format in
 - Not connected? Add it (no sign-in to start): `claude mcp add --transport http --scope user formato https://useformato.com/mcp`,
   or `codex mcp add formato --url https://useformato.com/mcp`. Other agents: https://useformato.com/get-started.md
 
-The worked examples named above are in this repository's `examples/` folder (`../../examples/` from here).
+The worked examples named above are in this skill's own `examples/` folder.

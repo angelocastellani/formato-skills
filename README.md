@@ -50,7 +50,7 @@ keep most of each sale. [How selling works](https://useformato.com/sell)
 ## Free sample format skills
 
 This repository also has four of Formato's nine faceless formats as plain skills (the writing engine, picture rules and
-worked examples; the renderer comes with each pack through Formato), plus the shared `whatif` skill they read first, and
+worked examples; the renderer comes with each pack through Formato), plus the shared `whatif` skill that picks between them, and
 the `formato` skill above.
 
 | Skill | What it makes | Example on Formato |
@@ -62,7 +62,7 @@ the `formato` skill above.
 
 ## Install the sample skills
 
-Clone the repo, then copy the skill folders into the place your agent loads skills from. The worked examples in `examples/` stay with the repo; open the repo (or copy `examples/` next to the skills) if you want the agent to read them.
+Clone the repo, then copy the skill folders into the place your agent loads skills from. Each format skill works on its own: its folder has the shared guides and its worked examples inside.
 
 ### Claude Code
 
@@ -97,7 +97,7 @@ npx skills add angelocastellani/formato-skills
 
 ## What's in here
 
-- `skills/` — each format's `SKILL.md` and any reference docs it points at, copied unchanged from the pack
+- `skills/` — each format's `SKILL.md` and any reference docs it points at, from the pack, plus the shared guides and its worked examples (copies: edit the originals, then run `node sync-shared.mjs`)
 - `examples/` — the worked examples those skills name (`film.json`, `scenes.tsx`, `SOURCES.md`)
 
 These are the format skills: the writing engine, picture rules and examples. They do not include the Remotion renderer, the voice and sound pipeline, or the other packs.

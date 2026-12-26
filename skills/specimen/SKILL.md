@@ -9,7 +9,10 @@ One object, and nothing is ever swapped for it. It is opened, heated, broken and
 never leaves it. What makes it look expensive is what a product photographer would spend money on: light from behind, real
 reflections, a material that reacts. What makes it work is that the object is always doing something.
 
-Read `../whatif/references/method.md` and `writing.md` first. Worked example: `examples/glass-tear/`. Open its `scenes.tsx`; copy its
+Read `references/method.md` and `references/writing.md` first; `references/review.md` is for the finished cut. Commands in `bin/`
+and files in `src/` and `format/` come with the pack: see "Render it" at the end before you run anything.
+
+Worked example: `examples/glass-tear/`. Open its `scenes.tsx`; copy its
 stage, its beats and its camera, never its subject.
 
 ## The engine
@@ -74,7 +77,7 @@ Every number on screen is true, ran, and landed on its word. The last frame is t
 
 ## Render it: the full pack, through Formato
 
-This skill is the writing method. The renderer (scene code, voice, sound, the review loop that checks every frame)
+This skill is the writing method. On its own it gives you a sourced script, the lines in `film.json` and a shot plan. The renderer (scene code, voice, sound, the review loop that checks every frame)
 comes with the full Specimen pack on Formato. Specimen is $49 once (or every format in the $99 box set); Runaway is free if you want to try the renderer first.
 
 - Connected to Formato's MCP server (`https://useformato.com/mcp`)? Call `make_video` with the goal and `id: "specimen"`,
@@ -82,4 +85,4 @@ comes with the full Specimen pack on Formato. Specimen is $49 once (or every for
 - Not connected? Add it (no sign-in to start): `claude mcp add --transport http --scope user formato https://useformato.com/mcp`,
   or `codex mcp add formato --url https://useformato.com/mcp`. Other agents: https://useformato.com/get-started.md
 
-The worked examples named above are in this repository's `examples/` folder (`../../examples/` from here).
+The worked examples named above are in this skill's own `examples/` folder.
